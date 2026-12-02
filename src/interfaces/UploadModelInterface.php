@@ -47,7 +47,7 @@ interface UploadModelInterface
      *
      * @return void
      */
-    public function setFile(UploadedFile $file = null): void;
+    public function setFile(?UploadedFile $file = null): void;
 
     /**
      * Get file.

@@ -415,7 +415,7 @@ abstract class BaseUpload extends Model
      *
      * @return void
      */
-    public function setFile(UploadedFile $file = null): void
+    public function setFile(?UploadedFile $file = null): void
     {
         $this->file = $file;
     }

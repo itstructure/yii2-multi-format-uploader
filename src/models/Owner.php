@@ -96,7 +96,7 @@ abstract class Owner extends \yii\db\ActiveRecord
      *
      * @return bool
      */
-    public static function removeOwner(int $ownerId, string $owner, string $ownerAttribute = null): bool
+    public static function removeOwner(int $ownerId, string $owner, ?string $ownerAttribute = null): bool
     {
         $deleted = static::deleteAll(static::buildFilterOptions($ownerId, $owner, $ownerAttribute));
 
@@ -179,7 +179,7 @@ abstract class Owner extends \yii\db\ActiveRecord
      *
      * @return array
      */
-    protected static function buildFilterOptions(int $ownerId, string $owner, string $ownerAttribute = null)
+    protected static function buildFilterOptions(int $ownerId, string $owner, ?string $ownerAttribute = null)
     {
         return array_merge([
             'ownerId' => $ownerId,

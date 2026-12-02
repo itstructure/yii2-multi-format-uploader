@@ -366,7 +366,7 @@ class Module extends BaseModule
      *
      * @return array
      */
-    public function getPreviewOptions(string $fileType, string $location, Mediafile $mediafile = null): array
+    public function getPreviewOptions(string $fileType, string $location, ?Mediafile $mediafile = null): array
     {
         if (null === $fileType || null === $location) {
             return [];

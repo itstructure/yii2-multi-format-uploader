@@ -93,7 +93,7 @@ class OwnerAlbum extends Owner
      *
      * @return Album[]
      */
-    public static function getAlbums(string $owner, int $ownerId, string $ownerAttribute = null)
+    public static function getAlbums(string $owner, int $ownerId, ?string $ownerAttribute = null)
     {
         return static::getAlbumsQuery(static::buildFilterOptions($ownerId, $owner, $ownerAttribute))->all();
     }

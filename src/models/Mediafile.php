@@ -220,7 +220,7 @@ class Mediafile extends ActiveRecord
      *
      * @return string
      */
-    public function getPreview(string $baseUrl = '', string $location = null, array $options = []): string
+    public function getPreview(string $baseUrl = '', ?string $location = null, array $options = []): string
     {
         $module = $this->getModule();
 
@@ -614,7 +614,7 @@ class Mediafile extends ActiveRecord
      *
      * @return string
      */
-    public function getViewUrl(string $url = null): string
+    public function getViewUrl(?string $url = null): string
     {
         $url = empty($url) ? $this->url : $url;
 
@@ -633,7 +633,7 @@ class Mediafile extends ActiveRecord
      */
     private function getOptions(
         array $options,
-        string $location = null,
+        ?string $location,
         Module $module,
         string $fileType) {
 

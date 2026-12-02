@@ -288,7 +288,7 @@ abstract class CommonUploadController extends Controller
      *
      * @return Mediafile
      */
-    private function setMediafileModel(int $id = null): Mediafile
+    private function setMediafileModel(?int $id = null): Mediafile
     {
         if (null === $id) {
             return new Mediafile();

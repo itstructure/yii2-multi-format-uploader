@@ -122,7 +122,7 @@ class Album extends ActiveRecord
      *
      * @return mixed
      */
-    public static function getAlbumTypes(string $key = null)
+    public static function getAlbumTypes(?string $key = null)
     {
         $types = [
             self::ALBUM_TYPE_IMAGE => Module::t('album', 'Image album'),
@@ -204,7 +204,7 @@ class Album extends ActiveRecord
      *
      * @return \Itstructure\MFUploader\models\ActiveRecord[]
      */
-    public function getMediaFiles(string $ownerAttribute = null)
+    public function getMediaFiles(?string $ownerAttribute = null)
     {
         return OwnerMediafile::getMediaFiles($this->type, $this->id, $ownerAttribute);
     }
@@ -216,7 +216,7 @@ class Album extends ActiveRecord
      *
      * @return ActiveQuery
      */
-    public function getMediaFilesQuery(string $ownerAttribute = null)
+    public function getMediaFilesQuery(?string $ownerAttribute = null)
     {
         return OwnerMediafile::getMediaFilesQuery([
             'owner' => $this->type,

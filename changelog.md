@@ -1,5 +1,12 @@
 ### CHANGE LOG:
 
+**3.2.10 December 2, 2026:**
+- Fix deprecations of PHP 8.4+: explicit nullable types of parameters.
+- Allow newer versions of AWS SDK: `aws/aws-sdk-php` is `^3.55.7` instead of `~3.55.7`. Newer AWS SDK brings newer Guzzle without PHP 8.4+ deprecations.
+- Update Composer installer hash for Scrutinizer.
+- Add maintenance status to README.
+- Upgrade copyright year.
+
 **3.2.9 October 20, 2025:**
 - Bug fix with preview methods.
 

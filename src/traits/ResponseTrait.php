@@ -19,7 +19,7 @@ trait ResponseTrait
      *
      * @return array
      */
-    protected function getSuccessResponse(string $message, array $data = null): array
+    protected function getSuccessResponse(string $message, ?array $data = null): array
     {
         return $this->getStatusResponse($message, 'success', $data);
     }
@@ -32,7 +32,7 @@ trait ResponseTrait
      *
      * @return array
      */
-    protected function getFailResponse(string $message, array $data = null): array
+    protected function getFailResponse(string $message, ?array $data = null): array
     {
         return $this->getStatusResponse($message, 'fail', $data);
     }
@@ -50,7 +50,7 @@ trait ResponseTrait
     protected function getStatusResponse(
         string $message,
         string $status,
-        array $data = null,
+        ?array $data = null,
         int $statusCode = 200): array {
 
         if (null === $data) {
